@@ -44,3 +44,6 @@ http-client.private.env.json
 Thumbs.db
 
 CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/
